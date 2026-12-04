@@ -49,7 +49,7 @@ export const liveGroups: LiveGroup[] = [
     id: "music",
     name: "Music",
     videos: [
-      { id: "OYCHs8_Fgjk", name: "Cozy bakery jazz", description: "Bossa nova and jazz" },
+      { id: "ga9cOrPbD7o", name: "Bakery cafe bossa nova", description: "Cozy coffee jazz, live 24/7" },
       { id: "IosjNLdAlnk", name: "Darksynth FM", description: "Dark synthwave" },
       { id: "E2vONfzoyRI", name: "Jazz lofi radio", description: "Lofi Girl, beats to chill and study to" },
       { id: "V-mss50iInU", name: "Relax bossa", description: "Bossa nova covers, live 24/7" },
@@ -177,7 +177,7 @@ export const bestGroup: LiveGroup = {
   id: "best",
   name: "Best",
   videos: [
-    "OYCHs8_Fgjk",
+    "ga9cOrPbD7o",
     "IosjNLdAlnk",
     "UQHWkaGATis",
     "_BMi3usEwi8",

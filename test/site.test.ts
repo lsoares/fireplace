@@ -73,7 +73,7 @@ it("has in the folder of a choice only the rows of the groups chosen, and the vi
 
   expect(manifest.catalogs.map(({ id }: { id: string }) => id)).toEqual(["live", "music", "space"])
   expect(read("groups=music,space/catalog/movie/music.json").metas).toHaveLength(rowSize)
-  expect(read("groups=music,space/stream/movie/fp-OYCHs8_Fgjk.json").streams).toHaveLength(1)
+  expect(read("groups=music,space/stream/movie/fp-ga9cOrPbD7o.json").streams).toHaveLength(1)
   expect(pathsOf(site)).toContain("groups=music,space/meta/movie/fp-7zmZ2JzuzxA.json")
   expect(pathsOf(site)).not.toContain("groups=music,space/meta/movie/fp-UQHWkaGATis.json")
 })
