@@ -5,18 +5,18 @@
     "embeds": "tsx src/check-embeds.ts",
     "preview": "npm run build && npx --yes serve dist -l 7003",
     "test": "vitest run --dir test",
-    "lint": "biome check .",
+    "lint": "biome check --error-on-warnings .",
     "knip": "knip",
-    "check": "biome check . && knip && tsc --noEmit -p . && vitest run --dir test",
+    "check": "biome check --error-on-warnings . && knip && tsc --noEmit -p . && vitest run --dir test",
     "postinstall": "git config core.hooksPath .githooks || true"
   },
   "type": "module",
   "private": true,
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "@types/node": "^26.6.11",
-    "knip": "^6.48.0",
-    "playwright": "^1.65.1",
+    "knip": "^6.53.0",
+    "playwright": "^1.65.2",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
